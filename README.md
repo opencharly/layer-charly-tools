@@ -8,7 +8,7 @@ is the family umbrella for the `tools` skills, but it currently carries **no
 `layer-*` repo and projected from there:
 
 - `layer-ripgrep` → `/charly-tools:ripgrep`
-- `layer-blogwatcher` → `/charly-tools:blogwatcher`
+- `layer-gifgrep` → `/charly-tools:gifgrep`
 - `layer-dsh` → `/charly-tools:dsh`, `/charly-tools:dsh-cli`
 - … and the rest of the `marketplace/tools/skills/` family.
 
